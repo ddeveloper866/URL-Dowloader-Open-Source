@@ -1,6 +1,6 @@
 # URL-Dowloader-Open-Source
 software designed for downloading your favorite videos—your cherished moments and the funniest clips from across the internet—without any restrictions.
-URL Downloader — Desktop Version 1.0 (Windows and macOS Intel)
+URL Downloader — Desktop Version 1.0 (Windows).
 Download audio and video from a URL in MP3, MP4, or WAV format. Runs directly on your computer—no installation required.
 Open Source. This project is open source (MIT license; see `LICENSE`) and is intended solely for educational or personal home use. It was designed entirely by artificial intelligence and reviewed by a human.
 The interface includes a language selector (PT/EN) at the top (Portuguese is the default; your selection is saved). There is also an "About" tab containing this notice in both languages, a PayPal QR code for voluntary contributions to `ddeveloper866`, and a technical support email address (`ddeveloper866@gmail.com`).
