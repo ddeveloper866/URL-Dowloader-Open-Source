@@ -7,8 +7,7 @@ The interface includes a language selector (PT/EN) at the top (Portuguese is the
 How to use (Windows)
 Double-click `URLDownloader-1.0-Windows.exe`.
 The program window will open immediately—it is a native window that runs without a console or a web browser. To exit the program, simply close the window.
-(The window utilizes the Microsoft Edge WebView2 Runtime, which is included by default in Windows 11 and in Windows 10 installations that have Edge installed. If it is missing, the program will display a notification explaining how to install it, rather than simply opening a blank window.)
-How to use (macOS Intel)
+(The window utilizes the Microsoft Edge WebView2 Runtime, which is included by default in Windows 11 and in Windows 10 installations that have Edge installed.
 Double-click the `URL downloader` application (found inside the .dmg file).
 (A Terminal window will also open—this acts as the program's server. Do not close it while using the application; to exit the program, close the Terminal window.)
 Your web browser will open automatically to the program's interface. First use: the app is not signed, so macOS will block it from
