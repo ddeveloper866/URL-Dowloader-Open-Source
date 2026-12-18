@@ -10,9 +10,7 @@ The program window will open immediately—it is a native window that runs witho
 (The window utilizes the Microsoft Edge WebView2 Runtime, which is included by default in Windows 11 and in Windows 10 installations that have Edge installed.
 Double-click the `URL downloader` application (found inside the .dmg file).
 (A Terminal window will also open—this acts as the program's server. Do not close it while using the application; to exit the program, close the Terminal window.)
-Your web browser will open automatically to the program's interface. First use: the app is not signed, so macOS will block it from
-opening ("cannot verify that the app is free from
-malware"). To authorize it: right-click the file and
+To authorize it: right-click the file and
 select Open (then confirm by clicking Open again), or go to
 System Settings → Privacy & Security and click
 Open Anyway next to the warning. Once authorized,
